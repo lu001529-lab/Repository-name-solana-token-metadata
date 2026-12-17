@@ -2,5 +2,5 @@
   "name": "USD Token",
   "symbol": "USDC",
   "description": "An independently issued Solana Token-2022 asset.",
-  "image": "curl -L -I "https://ipfs.filebase.io/ipfs/Qmb7q4gTxt3N6brK6QpGrtKUUuFMo36LFRfQ3K9FUgHzBV"
+  "image": "https://ipfs.filebase.io/ipfs/Qmb7q4gTxt3N6brK6QpGrtKUUuFMo36LFRfQ3K9FUgHzBV"
 }
